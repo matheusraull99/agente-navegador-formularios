@@ -16,7 +16,7 @@ A saída óbvia é escrever um robô por portal. Ela não escala: são cinco bas
 seletores para manter, e cada vez que um portal mexe no HTML alguém perde a
 manhã. Pior: os cinco robôs erram do mesmo jeito. O clássico é jogar
 `12.345.678/0001-90` num campo com `maxlength="14"` — o navegador aceita, corta
-em 14 caracteres e grava `12.345.678/00`. HTTP 200, tela verde, dado errado.
+em 14 caracteres e grava `12.345.678/000`. HTTP 200, tela verde, dado errado.
 
 E existe um segundo erro, mais silencioso ainda: tratar "enviei" como "deu
 certo". O portal responde 200, mostra "Protocolo registrado", e mesmo assim
